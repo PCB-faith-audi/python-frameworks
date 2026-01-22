@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="Framework map by category">
+  <defs>
+    <style>
+      .bg{fill:#0b1220}
+      .card{fill:#0f172a;stroke:#334155;stroke-width:2}
+      .h{fill:#e2e8f0;font:800 22px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial}
+      .t{fill:#cbd5e1;font:600 16px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial}
+      .chip{fill:#111827;stroke:#334155;stroke-width:1.5}
+      .chipText{fill:#e2e8f0;font:700 14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial}
+      .muted{fill:#94a3b8;font:600 14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial}
+    </style>
+  </defs>
+
+  <rect class="bg" width="1200" height="540"/>
+
+  <text x="60" y="70" class="h">Framework map (by typical use)</text>
+  <text x="60" y="100" class="muted">This is a practical grouping—not a strict taxonomy.</text>
+
+  <!-- Columns -->
+  <g transform="translate(60 140)">
+    <!-- Full-stack -->
+    <rect class="card" x="0" y="0" width="265" height="330" rx="18"/>
+    <text class="h" x="20" y="42">Full-stack</text>
+    <text class="t" x="20" y="72">Django</text>
+    <text class="t" x="20" y="98">TurboGears</text>
+    <text class="t" x="20" y="124">web2py</text>
+    <g transform="translate(20 160)">
+      <rect class="chip" x="0" y="0" width="210" height="30" rx="15"/>
+      <text class="chipText" x="14" y="20">ORM + admin + auth</text>
+      <rect class="chip" x="0" y="42" width="220" height="30" rx="15"/>
+      <text class="chipText" x="14" y="62">Best for CRUD platforms</text>
+    </g>
+
+    <!-- Micro -->
+    <rect class="card" x="295" y="0" width="265" height="330" rx="18"/>
+    <text class="h" x="315" y="42">Micro</text>
+    <text class="t" x="315" y="72">Flask</text>
+    <text class="t" x="315" y="98">Bottle</text>
+    <text class="t" x="315" y="124">CherryPy</text>
+    <text class="t" x="315" y="150">Pyramid</text>
+    <g transform="translate(315 180)">
+      <rect class="chip" x="0" y="0" width="225" height="30" rx="15"/>
+      <text class="chipText" x="14" y="20">Bring-your-own-parts</text>
+      <rect class="chip" x="0" y="42" width="215" height="30" rx="15"/>
+      <text class="chipText" x="14" y="62">Flexible architecture</text>
+    </g>
+
+    <!-- API-first -->
+    <rect class="card" x="590" y="0" width="265" height="330" rx="18"/>
+    <text class="h" x="610" y="42">API-first</text>
+    <text class="t" x="610" y="72">FastAPI</text>
+    <text class="t" x="610" y="98">Falcon</text>
+    <text class="t" x="610" y="124">Sanic</text>
+    <text class="t" x="610" y="150">Tornado</text>
+    <g transform="translate(610 180)">
+      <rect class="chip" x="0" y="0" width="230" height="30" rx="15"/>
+      <text class="chipText" x="14" y="20">Async + throughput</text>
+      <rect class="chip" x="0" y="42" width="235" height="30" rx="15"/>
+      <text class="chipText" x="14" y="62">Docs/validation (FastAPI)</text>
+    </g>
+
+    <!-- Data apps -->
+    <rect class="card" x="885" y="0" width="265" height="330" rx="18"/>
+    <text class="h" x="905" y="42">Data apps</text>
+    <text class="t" x="905" y="72">Streamlit</text>
+    <text class="t" x="905" y="98">Dash</text>
+    <text class="t" x="905" y="124">Panel</text>
+    <text class="t" x="905" y="150">Gradio</text>
+    <g transform="translate(905 180)">
+      <rect class="chip" x="0" y="0" width="230" height="30" rx="15"/>
+      <text class="chipText" x="14" y="20">Dashboards & demos</text>
+      <rect class="chip" x="0" y="42" width="220" height="30" rx="15"/>
+      <text class="chipText" x="14" y="62">Fast iteration</text>
+    </g>
+  </g>
+
+  <text x="60" y="505" class="muted">Tip: pick based on the primary job: platform app, API, realtime, or interactive data UI.</text>
+</svg>
